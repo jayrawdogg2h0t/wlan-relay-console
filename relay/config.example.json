@@ -1,0 +1,14 @@
+{
+  "driver_backend": "iw",
+  "iface": "wlan1",
+  "netctl": "/opt/wlanctl/nlctl",
+  "tools": {
+    "iw": "/usr/sbin/iw",
+    "ip": "/sbin/ip",
+    "ubus": "/usr/bin/ubus",
+    "tcpdump": "/usr/sbin/tcpdump",
+    "airodump-ng": "/usr/bin/airodump-ng",
+    "aireplay-ng": "/usr/bin/aireplay-ng",
+    "aircrack-ng": "/usr/bin/aircrack-ng"
+  }
+}

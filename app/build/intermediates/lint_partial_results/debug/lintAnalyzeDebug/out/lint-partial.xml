@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.wlanrelay.console.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.ready"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="27"
+            column="13"
+            startOffset="1288"
+            endLine="27"
+            endColumn="25"
+            endOffset="1300"/>
+        <location id="R.color.ok"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="11"
+            column="12"
+            startOffset="392"
+            endLine="11"
+            endColumn="21"
+            endOffset="401"/>
+        <location id="R.string.band"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="19"
+            column="13"
+            startOffset="857"
+            endLine="19"
+            endColumn="24"
+            endOffset="868"/>
+        <location id="R.color.danger"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="10"
+            column="12"
+            startOffset="351"
+            endLine="10"
+            endColumn="25"
+            endOffset="364"/>
+        <entry
+            name="model"
+            string="color[bg(U),primary(U),surface(U),text(U),muted(U),surface_2(U),on_primary(U),danger(D),ok(D)],id[editHost(U),editPort(U),editUser(U),editPassword(U),editPrivateKey(U),editKeyPassphrase(U),editFingerprint(U),editIface(U),editAgentPath(U),buttonConnect(U),textConnectionStatus(U),buttonRefresh(U),textDashboard(U),switchMonitor(U),editChannel(U),spinnerBand(U),buttonApplyMonitor(U),checkAuthorized(U),buttonUsbCaptureStart(U),buttonUsbCaptureStop(U),textUsbStatus(U),proceduresContainer(U),buttonListCaptures(U),textCaptures(U),textOutput(U)],layout[activity_main(U)],string[app_name(U),connection(U),host(U),port(U),user(U),password(U),private_key(U),key_passphrase(U),fingerprint(U),iface(U),agent_path(U),connect(U),not_connected(U),dashboard(U),refresh(U),monitor(U),channel(U),apply(U),authorization(U),procedures(U),captures(U),list_captures(U),output(U),band(D),ready(D)],style[Theme_WlanRelayConsole(U),Widget_Material3_Button_OutlinedButton(R),Theme_Material3_Dark_NoActionBar(R)];22^0^23^1^2^24^3^25^4^26^27^28^29^2a^2b^2c^2d^2e^2f^30^31^32^33^34^35^3d^36^37^38^39,3c^3e^1^6^2^0^3^4;;;"/>
+    </map>
+
+</incidents>

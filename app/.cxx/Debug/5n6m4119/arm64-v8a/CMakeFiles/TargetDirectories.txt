@@ -1,0 +1,9 @@
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/CMakeFiles/wlanusb_libusb.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/CMakeFiles/wlanusb.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/devourer.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/edit_cache.dir
+/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/rebuild_cache.dir

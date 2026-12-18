@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0F14</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="muted">#8B9AA9</color>
+    <color name="ok">#5EE39A</color>
+    <color name="on_primary">#06121B</color>
+    <color name="primary">#4CC2FF</color>
+    <color name="surface">#141B24</color>
+    <color name="surface_2">#1B2531</color>
+    <color name="text">#E6EDF3</color>
+    <string name="agent_path">Agent path</string>
+    <string name="app_name">WLAN Relay Console</string>
+    <string name="apply">Apply</string>
+    <string name="authorization">I am authorized to test the selected target network</string>
+    <string name="band">Channel width</string>
+    <string name="captures">Captures</string>
+    <string name="channel">Channel</string>
+    <string name="connect">Connect</string>
+    <string name="connection">Relay connection</string>
+    <string name="dashboard">Device dashboard</string>
+    <string name="fingerprint">Expected host key SHA256</string>
+    <string name="host">Host</string>
+    <string name="iface">Wi-Fi interface</string>
+    <string name="key_passphrase">Key passphrase</string>
+    <string name="list_captures">List captures</string>
+    <string name="monitor">Monitor mode</string>
+    <string name="not_connected">Not connected</string>
+    <string name="output">Output</string>
+    <string name="password">Password</string>
+    <string name="port">Port</string>
+    <string name="private_key">Private key (optional)</string>
+    <string name="procedures">Procedures</string>
+    <string name="ready">Ready</string>
+    <string name="refresh">Refresh</string>
+    <string name="user">User</string>
+    <style name="Theme.WlanRelayConsole" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

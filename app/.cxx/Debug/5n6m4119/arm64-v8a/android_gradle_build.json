@@ -1,0 +1,63 @@
+{
+  "buildFiles": [
+    "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/redstar/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/redstar/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "devourer::@ba178430223a1f9ecef6": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "devourer",
+      "output": "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/libdevourer.a"
+    },
+    "kestrel_halbb::@ba178430223a1f9ecef6": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "kestrel_halbb"
+    },
+    "kestrel_halrf::@ba178430223a1f9ecef6": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "kestrel_halrf"
+    },
+    "wlanusb::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "wlanusb",
+      "output": "/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/libwlanusb.so",
+      "runtimeFiles": []
+    },
+    "wlanusb_libusb::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "wlanusb_libusb",
+      "output": "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/libwlanusb_libusb.a"
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

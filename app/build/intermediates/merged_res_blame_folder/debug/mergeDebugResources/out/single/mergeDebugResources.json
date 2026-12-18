@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.wlanrelay.console.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.wlanrelay.console.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/redstar/.gradle/daemon/8.14.8/com.wlanrelay.console.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "/home/redstar/.gradle/daemon/8.14.8/com.wlanrelay.console.app-main-38:/layout/activity_main.xml"
+    }
+]

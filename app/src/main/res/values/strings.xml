@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WLAN Relay Console</string>
+    <string name="connection">Relay connection</string>
+    <string name="host">Host</string>
+    <string name="port">Port</string>
+    <string name="user">User</string>
+    <string name="password">Password</string>
+    <string name="private_key">Private key (optional)</string>
+    <string name="key_passphrase">Key passphrase</string>
+    <string name="fingerprint">Expected host key SHA256</string>
+    <string name="iface">Wi-Fi interface</string>
+    <string name="agent_path">Agent path</string>
+    <string name="connect">Connect</string>
+    <string name="dashboard">Device dashboard</string>
+    <string name="refresh">Refresh</string>
+    <string name="monitor">Monitor mode</string>
+    <string name="channel">Channel</string>
+    <string name="band">Channel width</string>
+    <string name="apply">Apply</string>
+    <string name="authorization">I am authorized to test the selected target network</string>
+    <string name="procedures">Procedures</string>
+    <string name="captures">Captures</string>
+    <string name="list_captures">List captures</string>
+    <string name="output">Output</string>
+    <string name="not_connected">Not connected</string>
+    <string name="ready">Ready</string>
+</resources>

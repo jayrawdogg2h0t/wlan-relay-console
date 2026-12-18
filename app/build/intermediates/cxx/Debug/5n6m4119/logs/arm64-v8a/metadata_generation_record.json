@@ -1,0 +1,171 @@
+[
+  {
+    "level_": 0,
+    "message_": "Start JSON generation. Platform version: 24 min SDK version: arm64-v8a",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "rebuilding JSON /home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/android_gradle_build.json due to:",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "- a file changed",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "  - /home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt (LAST_MODIFIED_CHANGED)",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "  - /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/CMakeLists.txt (LAST_MODIFIED_CHANGED)",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "keeping json folder \u0027/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a\u0027 but regenerating project",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "executing cmake /home/redstar/Android/Sdk/cmake/3.22.1/bin/cmake \\\n  -H/home/redstar/Projects/wlan-relay-console/native/wlanusb \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d24 \\\n  -DANDROID_PLATFORM\u003dandroid-24 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125 \\\n  -DCMAKE_ANDROID_NDK\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/home/redstar/Android/Sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a \\\n  -GNinja \\\n  -DANDROID_STL\u003dc++_static \\\n  \"-DANDROID_CPP_FEATURES\u003dexceptions rtti\"\n",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "/home/redstar/Android/Sdk/cmake/3.22.1/bin/cmake \\\n  -H/home/redstar/Projects/wlan-relay-console/native/wlanusb \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d24 \\\n  -DANDROID_PLATFORM\u003dandroid-24 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125 \\\n  -DCMAKE_ANDROID_NDK\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/home/redstar/Android/Sdk/ndk/26.1.10909125/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/home/redstar/Android/Sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a \\\n  -GNinja \\\n  -DANDROID_STL\u003dc++_static \\\n  \"-DANDROID_CPP_FEATURES\u003dexceptions rtti\"\n",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "Received process result: 0",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "Exiting generation of /home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/compile_commands.json.bin normally",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "done executing cmake",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "hard linked /home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/compile_commands.json to /home/redstar/Projects/wlan-relay-console/app/.cxx/tools/debug/arm64-v8a/compile_commands.json",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "JSON generation completed without problems",
+    "file_": "/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  }
+]

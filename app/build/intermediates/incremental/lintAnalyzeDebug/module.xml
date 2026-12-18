@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/home/redstar/Projects/wlan-relay-console/app"
+    name=":app"
+    type="APP"
+    maven="wlan-relay-console:app:unspecified"
+    agpVersion="8.5.2"
+    buildFolder="build"
+    bootClassPath="/home/redstar/Android/Sdk/platforms/android-34/android.jar:/home/redstar/Android/Sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>

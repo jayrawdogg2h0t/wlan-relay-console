@@ -1,0 +1,11 @@
+{
+  "host": "192.168.1.1",
+  "port": 22,
+  "user": "root",
+  "iface": "wlan1",
+  "agent": "/opt/wlanctl/agent.py",
+  "python": "python3",
+  "identity": "/data/data/com.termux/files/home/.ssh/id_ed25519",
+  "ssh_options": ["StrictHostKeyChecking=accept-new"],
+  "captures_root": "/opt/wlanctl/captures"
+}

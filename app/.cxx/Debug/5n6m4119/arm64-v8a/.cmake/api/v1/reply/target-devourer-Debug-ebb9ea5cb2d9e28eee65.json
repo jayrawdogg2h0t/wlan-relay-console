@@ -1,0 +1,2404 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "devourer/libdevourer.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"target_compile_definitions",
+			"target_include_directories",
+			"target_compile_features",
+			"target_sources"
+		],
+		"files" : 
+		[
+			"devourer/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 201,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 298,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 544,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 347,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 336,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 371,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 390,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 379,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 512,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 520,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 529,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 564,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 572,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 580,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 306,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 307,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 308,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 309,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 310,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 311,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 312,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 648,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 678,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 288,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 316,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 340,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 359,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 376,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 385,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 497,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 516,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 524,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 536,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 555,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 568,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 576,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 646,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 677,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti  -fno-limit-debug-info  -fPIC"
+				},
+				{
+					"fragment" : "-std=gnu++20"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "DEVOURER_HAVE_8733B=1"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "DEVOURER_HAVE_8814=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "DEVOURER_HAVE_JAGUAR1=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "DEVOURER_HAVE_JAGUAR2=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8821C=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8822B=1"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "DEVOURER_HAVE_JAGUAR3=1"
+				},
+				{
+					"backtrace" : 10,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822C=1"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822E=1"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "DEVOURER_HAVE_KESTREL=1"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "DEVOURER_HAVE_KESTREL_8852B=1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "DEVOURER_HAVE_KESTREL_8852C=1"
+				},
+				{
+					"backtrace" : 15,
+					"define" : "DEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 16,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6"
+				},
+				{
+					"backtrace" : 24,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf/g6"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					25
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				6,
+				8,
+				10,
+				13,
+				16,
+				18,
+				20,
+				27,
+				29,
+				34,
+				37,
+				39,
+				55,
+				70,
+				72,
+				75,
+				77,
+				87,
+				95,
+				97,
+				99,
+				101,
+				103,
+				105,
+				107,
+				109,
+				111,
+				113,
+				122,
+				124,
+				126,
+				128,
+				130,
+				137,
+				138,
+				144,
+				145,
+				154,
+				156,
+				158,
+				160,
+				163,
+				165,
+				168,
+				170,
+				171,
+				183,
+				184,
+				186,
+				188,
+				190,
+				192,
+				202,
+				204,
+				206,
+				208
+			],
+			"sysroot" : 
+			{
+				"path" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+			}
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC"
+				},
+				{
+					"fragment" : "-std=gnu11"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "DEVOURER_HAVE_8733B=1"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "DEVOURER_HAVE_8814=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "DEVOURER_HAVE_JAGUAR1=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "DEVOURER_HAVE_JAGUAR2=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8821C=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8822B=1"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "DEVOURER_HAVE_JAGUAR3=1"
+				},
+				{
+					"backtrace" : 10,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822C=1"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822E=1"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "DEVOURER_HAVE_KESTREL=1"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "DEVOURER_HAVE_KESTREL_8852B=1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "DEVOURER_HAVE_KESTREL_8852C=1"
+				},
+				{
+					"backtrace" : 15,
+					"define" : "DEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 16,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6"
+				},
+				{
+					"backtrace" : 24,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf/g6"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				9,
+				79,
+				81,
+				83,
+				85,
+				115,
+				117,
+				120,
+				140,
+				142,
+				147,
+				149,
+				173,
+				175,
+				177,
+				179,
+				181,
+				195,
+				197,
+				210,
+				212
+			],
+			"sysroot" : 
+			{
+				"path" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+			}
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "kestrel_halrf::@ba178430223a1f9ecef6"
+		},
+		{
+			"id" : "kestrel_halbb::@ba178430223a1f9ecef6"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "wlanusb_libusb::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "devourer::@ba178430223a1f9ecef6",
+	"name" : "devourer",
+	"nameOnDisk" : "libdevourer.a",
+	"paths" : 
+	{
+		"build" : "devourer",
+		"source" : "devourer"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				7,
+				11,
+				12,
+				14,
+				15,
+				17,
+				19,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				28,
+				30,
+				31,
+				32,
+				33,
+				35,
+				36,
+				38,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				71,
+				73,
+				74,
+				76,
+				78,
+				80,
+				82,
+				84,
+				86,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				96,
+				98,
+				100,
+				102,
+				104,
+				106,
+				108,
+				110,
+				112,
+				114,
+				116,
+				118,
+				119,
+				121,
+				123,
+				125,
+				127,
+				129,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				139,
+				141,
+				143,
+				146,
+				148,
+				150,
+				151,
+				152,
+				153,
+				155,
+				157,
+				159,
+				161,
+				162,
+				164,
+				166,
+				167,
+				169,
+				172,
+				174,
+				176,
+				178,
+				180,
+				182,
+				185,
+				187,
+				189,
+				191,
+				193,
+				194,
+				196,
+				198,
+				199,
+				200,
+				201,
+				203,
+				205,
+				207,
+				209,
+				211,
+				213
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				6,
+				8,
+				9,
+				10,
+				13,
+				16,
+				18,
+				20,
+				27,
+				29,
+				34,
+				37,
+				39,
+				55,
+				70,
+				72,
+				75,
+				77,
+				79,
+				81,
+				83,
+				85,
+				87,
+				95,
+				97,
+				99,
+				101,
+				103,
+				105,
+				107,
+				109,
+				111,
+				113,
+				115,
+				117,
+				120,
+				122,
+				124,
+				126,
+				128,
+				130,
+				137,
+				138,
+				140,
+				142,
+				144,
+				145,
+				147,
+				149,
+				154,
+				156,
+				158,
+				160,
+				163,
+				165,
+				168,
+				170,
+				171,
+				173,
+				175,
+				177,
+				179,
+				181,
+				183,
+				184,
+				186,
+				188,
+				190,
+				192,
+				195,
+				197,
+				202,
+				204,
+				206,
+				208,
+				210,
+				212
+			]
+		},
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				214,
+				215,
+				216,
+				217,
+				218,
+				219,
+				220,
+				221,
+				222,
+				223,
+				224,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244,
+				245,
+				246,
+				247,
+				248,
+				249,
+				250,
+				251,
+				252,
+				253,
+				254,
+				255,
+				256,
+				257,
+				258,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				265,
+				266,
+				267,
+				268
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/logger.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/StoppableThread.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/Event.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/hal/basic_types.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/hal/hal_com_reg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/ieee80211_radiotap.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/HalmacCfgParam.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/HalmacCfgParam.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/ParsedRadioPacket.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/src/Radiotap.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/RadiotapBuilder.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RadiotapBuilder.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/Transport.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/RtlAdapter.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RtlAdapter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RtlUsbAdapter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/UsbTransport.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/UsbTransport.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/UsbDeviceLock.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/UsbDeviceLock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/UsbOpen.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/UsbOpen.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/SelectedChannel.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RateDefinitions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RxPacket.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/TxDescBits.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/BeamformingSounder.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/TxMode.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/TxMode.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/TxPower.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/TxPower.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/TxStats.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/ThermalStatus.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/TxCaps.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/LinkHealth.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/LinkHealth.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/RxQuality.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/chanmig/ChannelScore.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/ChannelScore.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/chanmig/MigGate.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigGate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/ChannelDef.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/ActiveLink.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/EvidenceStore.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/ScanPlan.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/SurveyRecord.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/SurveyJsonl.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/JsonlLite.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigTypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigWire.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigConfig.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigClock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigProposer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/chanmig/MigResponder.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/sensing/SenseWindow.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/sensing/SenseWindow.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/sensing/SurveyFrameAgg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/sensing/DwellExecutor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetState.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetTypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetWire.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/StreamTelemetry.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetAuthority.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetFollower.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetPolicy.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetSense.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetFusion.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/hopset/HopsetEvents.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/IRadio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/IRtlRadio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/SignalStop.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/SignalStop.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/WiFiDriver.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/WiFiDriver.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/registry_priv.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/LaCapture.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/LaCapture.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/PhyTableLoader.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "devourer/src/PhyTableLoader.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8812a_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/hal8812a_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8821a_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/hal8821a_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/Hal8812PwrSeq.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/Hal8812PwrSeq.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/Hal8821APwrSeq.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/Hal8821APwrSeq.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/Hal8812a_TxPwrTrack.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/Hal8812a_TxPwrTrack.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/Hal8812PhyReg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/Hal8821PhyReg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/rtl8812a_hal.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/rtl8812a_recv.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/hal/rtl8812a_spec.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/Firmware.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/RtlJaguarDevice.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/RtlJaguarDevice.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/HalModule.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/HalModule.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/RadioManagementModule.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/RadioManagementModule.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/EepromManager.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/EepromManager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/FirmwareManager.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/FirmwareManager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/Iqk8812a.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/Iqk8812a.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/PhydmWatchdog.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/PhydmWatchdog.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/PowerTracking8812a.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/PowerTracking8812a.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/FrameParser.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/FrameParser.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/BbDbgportReader.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 26,
+			"path" : "devourer/src/jaguar1/BbDbgportReader.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 27,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8814a_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 27,
+			"path" : "devourer/hal/hal8814a_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 27,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/Hal8814PwrSeq.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 27,
+			"path" : "devourer/hal/Hal8814PwrSeq.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 27,
+			"path" : "devourer/hal/Hal8814PhyReg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 27,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8814a/Hal8814_PhyTables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 27,
+			"path" : "devourer/hal/phydm/rtl8814a/Hal8814_PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 27,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar1/Iqk8814a.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 27,
+			"path" : "devourer/src/jaguar1/Iqk8814a.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/RtlJaguar2Device.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/RtlJaguar2Device.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/HalJaguar2.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/HalJaguar2.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/HalmacJaguar2Fw.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/HalmacJaguar2Fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/HalmacJaguar2MacInit.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/HalmacJaguar2MacInit.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/HalmacJaguar2Regs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/FrameParserJaguar2.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/ChipVariant.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/Jaguar2PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/Jaguar2Calibration.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/Phy8822bTables.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/Halrf8822b.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "devourer/src/jaguar2/Halrf8822b.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 29,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8822b_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 29,
+			"path" : "devourer/hal/hal8822b_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 29,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8822b/Hal8822b_PhyTables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 29,
+			"path" : "devourer/hal/phydm/rtl8822b/Hal8822b_PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 30,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/Phy8821cTables.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 30,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar2/Halrf8821c.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 30,
+			"path" : "devourer/src/jaguar2/Halrf8821c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 30,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8821c_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 30,
+			"path" : "devourer/hal/hal8821c_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 30,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8821c/Hal8821c_PhyTables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 30,
+			"path" : "devourer/hal/phydm/rtl8821c/Hal8821c_PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/Jaguar3PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/Jaguar3Calibration.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/ChipVariant.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/RtlJaguar3Device.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/RtlJaguar3Device.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/HalJaguar3.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/HalJaguar3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/HalmacJaguar3Fw.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/HalmacJaguar3Fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/HalmacJaguar3MacInit.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/HalmacJaguar3MacInit.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/HalmacJaguar3Regs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/RadioManagementJaguar3.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/RadioManagementJaguar3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/PhydmRuntimeJaguar3.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/PhydmRuntimeJaguar3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/FrameParserJaguar3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/PhyTableLoaderJaguar3.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/PhyTableLoaderJaguar3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/Phy8822cTables.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/Halrf8822c.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 31,
+			"path" : "devourer/src/jaguar3/Halrf8822c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 32,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8822c_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 32,
+			"path" : "devourer/hal/hal8822c_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 32,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8822c/Hal8822c_PhyTables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 32,
+			"path" : "devourer/hal/phydm/rtl8822c/Hal8822c_PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 32,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8822c/Hal8822c_IqkNctl.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 32,
+			"path" : "devourer/hal/phydm/rtl8822c/Hal8822c_IqkNctl.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 33,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8822e_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 33,
+			"path" : "devourer/hal/hal8822e_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 33,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/phydm/rtl8822e/Hal8822e_PhyTables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 33,
+			"path" : "devourer/hal/phydm/rtl8822e/Hal8822e_PhyTables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 33,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/Phy8822eTables.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 33,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/jaguar3/Halrf8822e.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 33,
+			"path" : "devourer/src/jaguar3/Halrf8822e.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/rtl8733b/Rtl8733bDevice.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/src/rtl8733b/Rtl8733bDevice.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/rtl8733b/Rtl8733bBringup.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/src/rtl8733b/Rtl8733bBringup.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/rtl8733b/Halmac8733bMac.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/src/rtl8733b/Halmac8733bMac.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/rtl8733b/Phy8733b.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/src/rtl8733b/Phy8733b.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/src/rtl8733b/Rtl8733bUsbIds.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8733b_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/hal/hal8733b_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 34,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8733b_tables.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "devourer/hal/hal8733b_tables.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/ChipVariant.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/KestrelUsbIds.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/MacRegAx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/kestrel/HalKestrel.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/HalKestrel.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/kestrel/KestrelFw.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/KestrelFw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/kestrel/KestrelFwSched.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/KestrelLe.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 35,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/src/kestrel/RtlKestrelDevice.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 35,
+			"path" : "devourer/src/kestrel/RtlKestrelDevice.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 36,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8852b_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 36,
+			"path" : "devourer/hal/hal8852b_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 37,
+			"compileGroupIndex" : 1,
+			"path" : "devourer/hal/hal8852c_fw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 37,
+			"path" : "devourer/hal/hal8852c_fw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_cfo_trk.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_ch_info.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_dig.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_edcca.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_env_mntr.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_hw_cfg.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_init.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_interface.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_math_lib.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_physts.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_pmac_setting.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_8852b_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_hwimg_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_reg_cfg_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_8852c_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_hwimg_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_reg_cfg_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/kestrel_halbb_glue.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 38,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/kestrel_halbb_helpers.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_hw_cfg.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_init.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_interface.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_iqk.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_pmac.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_dack_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_dpk_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_efuse_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_hwimg_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_iqk_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_kfree_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_ops_rtl8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_reg_cfg_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_tssi_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_txgapk_8852b.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c_api.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_dack_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_dpk_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_efuse_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_hwimg_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_iqk_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_kfree_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_ops_rtl8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_reg_cfg_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_tssi_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_txgapk_8852c.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/kestrel_halrf_glue.c.o",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 39,
+			"isGenerated" : true,
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a/devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/kestrel_halrf_helpers.c.o",
+			"sourceGroupIndex" : 2
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

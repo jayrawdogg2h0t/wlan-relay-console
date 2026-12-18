@@ -1,0 +1,271 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "/home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/libwlanusb.so"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"target_compile_options",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 47,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 50,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti  -fno-limit-debug-info  -fPIC"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-fexceptions"
+				},
+				{
+					"fragment" : "-std=gnu++20"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_8733B=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_8814=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR1=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR2=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8821C=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR2_8822B=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR3=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822C=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_JAGUAR3_8822E=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_KESTREL=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_KESTREL_8852B=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_HAVE_KESTREL_8852C=1"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "DEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN"
+				},
+				{
+					"define" : "wlanusb_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					2
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			],
+			"sysroot" : 
+			{
+				"path" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+			}
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "wlanusb_libusb::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "devourer::@ba178430223a1f9ecef6"
+		}
+	],
+	"id" : "wlanusb::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-Wl,--gc-sections",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "devourer/libdevourer.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "libwlanusb_libusb.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/24/liblog.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-llog",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-latomic -lm",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX",
+		"sysroot" : 
+		{
+			"path" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+		}
+	},
+	"name" : "wlanusb",
+	"nameOnDisk" : "libwlanusb.so",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "jni/UsbWifiBridge.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "SHARED_LIBRARY"
+}

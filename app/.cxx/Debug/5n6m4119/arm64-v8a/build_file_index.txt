@@ -1,0 +1,2 @@
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/CMakeLists.txt
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/CMakeLists.txt

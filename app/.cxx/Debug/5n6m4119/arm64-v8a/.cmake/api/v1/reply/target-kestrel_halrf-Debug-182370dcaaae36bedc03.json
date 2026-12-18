@@ -1,0 +1,548 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_api.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_hw_cfg.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_init.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_interface.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_iqk.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_pmac.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_8852b_api.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_dack_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_dpk_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_efuse_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_hwimg_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_iqk_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_kfree_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_ops_rtl8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_reg_cfg_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_tssi_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852b/halrf_txgapk_8852b.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_8852c_api.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_dack_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_dpk_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_efuse_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_hwimg_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_iqk_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_kfree_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_ops_rtl8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_reg_cfg_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_tssi_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/vendor/halrf_8852c/halrf_txgapk_8852c.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/kestrel_halrf_glue.c.o"
+		},
+		{
+			"path" : "devourer/CMakeFiles/kestrel_halrf.dir/./hal/halrf/g6/kestrel_halrf_helpers.c.o"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_compile_options",
+			"target_compile_definitions",
+			"target_include_directories",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"devourer/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 661,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 676,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 673,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 667,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 665,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-w"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-fdata-sections"
+				},
+				{
+					"fragment" : "-std=gnu11"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "CONFIG_RTL8852B=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "CONFIG_RTL8852C=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "KESTREL_HALRF_PRESENT=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "PLATFOM_IS_LITTLE_ENDIAN=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "RF_8852B_SUPPORT=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "RF_8852C_SUPPORT=1"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf/g6/vendor"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf/g6/vendor/halrf_8852b"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halrf/g6/vendor/halrf_8852c"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6/vendor"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6/vendor/halbb_8852b"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/halbb/g6/vendor/halbb_8852c"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					5
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32
+			],
+			"sysroot" : 
+			{
+				"path" : "/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+			}
+		}
+	],
+	"id" : "kestrel_halrf::@ba178430223a1f9ecef6",
+	"name" : "kestrel_halrf",
+	"paths" : 
+	{
+		"build" : "devourer",
+		"source" : "devourer"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_api.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_hw_cfg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_interface.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_iqk.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_pmac.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b_api.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_dack_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_dpk_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_efuse_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_hwimg_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_iqk_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_kfree_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_ops_rtl8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_reg_cfg_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_tssi_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852b/halrf_txgapk_8852b.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c_api.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_dack_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_dpk_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_efuse_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_hwimg_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_iqk_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_kfree_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_ops_rtl8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_reg_cfg_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_tssi_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/vendor/halrf_8852c/halrf_txgapk_8852c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/kestrel_halrf_glue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "devourer/hal/halrf/g6/kestrel_halrf_helpers.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "OBJECT_LIBRARY"
+}

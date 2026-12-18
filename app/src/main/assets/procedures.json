@@ -1,0 +1,177 @@
+{
+  "procedures": [
+    {
+      "id": "openwrt_status",
+      "label": "Probe relay procedures",
+      "description": "Query the selected driver backend for interface state.",
+      "action": "status",
+      "args": [
+        {
+          "key": "backend",
+          "label": "Driver backend",
+          "type": "select",
+          "default": "iw",
+          "options": ["iw", "ubus", "netlink"]
+        }
+      ]
+    },
+    {
+      "id": "monitor_on",
+      "label": "Enable monitor mode",
+      "description": "Put the RTL88xxAU interface into monitor mode.",
+      "action": "set_monitor",
+      "args": [
+        {"key": "enabled", "label": "Enabled", "type": "bool", "default": "true"},
+        {"key": "channel", "label": "Channel", "type": "number", "default": "6"},
+        {
+          "key": "band",
+          "label": "Channel width",
+          "type": "select",
+          "default": "HT20",
+          "options": ["HT20", "HT40+", "HT40-", "VHT80"]
+        }
+      ]
+    },
+    {
+      "id": "monitor_off",
+      "label": "Disable monitor mode",
+      "description": "Return the interface to station mode.",
+      "action": "set_monitor",
+      "args": [
+        {"key": "enabled", "label": "Enabled", "type": "bool", "default": "false"}
+      ]
+    },
+    {
+      "id": "usb_capture_start",
+      "label": "Start local USB capture",
+      "description": "Capture through an attached USB adapter with the userspace driver.",
+      "action": "usb_capture",
+      "args": [
+        {"key": "channel", "label": "Channel", "type": "number", "default": "6"},
+        {
+          "key": "band",
+          "label": "Channel width",
+          "type": "select",
+          "default": "HT20",
+          "options": ["HT20", "HT40+", "HT40-", "VHT80", "10M"]
+        }
+      ]
+    },
+    {
+      "id": "capture_start",
+      "label": "Start capture",
+      "description": "Start airodump-ng on the monitor interface.",
+      "action": "capture_start",
+      "args": [
+        {"key": "channel", "label": "Channel", "type": "number", "default": "6"},
+        {"key": "bssid", "label": "BSSID filter (optional)", "type": "text", "default": ""},
+        {"key": "duration", "label": "Duration seconds (0 = manual)", "type": "number", "default": "0"}
+      ]
+    },
+    {
+      "id": "capture_stop",
+      "label": "Stop capture",
+      "description": "Stop a running capture by id.",
+      "action": "capture_stop",
+      "args": [
+        {"key": "id", "label": "Capture id", "type": "text", "default": "latest"}
+      ]
+    },
+    {
+      "id": "capture_list",
+      "label": "List captures",
+      "description": "List capture files stored on the relay.",
+      "action": "capture_list",
+      "args": []
+    },
+    {
+      "id": "capture_export",
+      "label": "Export capture",
+      "description": "Download a capture to Downloads/WlanRelayConsole.",
+      "action": "download_capture",
+      "args": [
+        {"key": "id", "label": "Capture id", "type": "text", "default": "latest"}
+      ]
+    },
+    {
+      "id": "hop_start",
+      "label": "Start channel hopping",
+      "description": "Cycle the monitor interface through channels.",
+      "action": "hop_start",
+      "args": [
+        {"key": "channels", "label": "Channels (comma separated)", "type": "text", "default": "1,6,11"},
+        {"key": "dwell", "label": "Dwell seconds", "type": "number", "default": "2"}
+      ]
+    },
+    {
+      "id": "hop_stop",
+      "label": "Stop channel hopping",
+      "description": "Stop the channel hopper.",
+      "action": "hop_stop",
+      "args": []
+    },
+    {
+      "id": "inject_deauth",
+      "label": "Deauth test",
+      "description": "Authorized deauthentication test against one BSSID.",
+      "action": "inject_test",
+      "dangerous": true,
+      "args": [
+        {"key": "attack", "label": "Attack", "type": "hidden", "default": "deauth"},
+        {"key": "bssid", "label": "Target BSSID", "type": "text", "default": ""},
+        {"key": "client", "label": "Client MAC (optional)", "type": "text", "default": ""},
+        {"key": "count", "label": "Frame count", "type": "number", "default": "10"}
+      ]
+    },
+    {
+      "id": "inject_fakeauth",
+      "label": "Fake-auth test",
+      "description": "Authorized fake authentication test.",
+      "action": "inject_test",
+      "dangerous": true,
+      "args": [
+        {"key": "attack", "label": "Attack", "type": "hidden", "default": "fakeauth"},
+        {"key": "bssid", "label": "Target BSSID", "type": "text", "default": ""},
+        {"key": "count", "label": "Attempts", "type": "number", "default": "3"}
+      ]
+    },
+    {
+      "id": "inject_arpreplay",
+      "label": "ARP replay test",
+      "description": "Authorized ARP replay test against one BSSID.",
+      "action": "inject_test",
+      "dangerous": true,
+      "args": [
+        {"key": "attack", "label": "Attack", "type": "hidden", "default": "arpreplay"},
+        {"key": "bssid", "label": "Target BSSID", "type": "text", "default": ""}
+      ]
+    },
+    {
+      "id": "deploy_binary",
+      "label": "Deploy binary",
+      "description": "Upload a native tool to the relay tool registry with checksum verification.",
+      "action": "deploy_tool",
+      "args": [
+        {"key": "binary", "label": "Binary file", "type": "file", "default": ""},
+        {"key": "name", "label": "Tool name", "type": "text", "default": "custom-tool"}
+      ]
+    },
+    {
+      "id": "run_tool",
+      "label": "Run registered tool",
+      "description": "Invoke a registered binary with a JSON array of validated arguments.",
+      "action": "run_tool",
+      "args": [
+        {
+          "key": "tool",
+          "label": "Tool",
+          "type": "select",
+          "default": "airodump-ng",
+          "options": ["airodump-ng", "aireplay-ng", "tcpdump", "aircrack-ng", "iw", "custom-tool"]
+        },
+        {"key": "argv", "label": "Arguments JSON array", "type": "text", "default": "[]"},
+        {"key": "timeout", "label": "Timeout seconds", "type": "number", "default": "30"}
+      ]
+    }
+  ]
+}

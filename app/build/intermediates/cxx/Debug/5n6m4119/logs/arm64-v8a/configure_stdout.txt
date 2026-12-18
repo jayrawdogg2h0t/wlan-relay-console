@@ -1,0 +1,3 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a

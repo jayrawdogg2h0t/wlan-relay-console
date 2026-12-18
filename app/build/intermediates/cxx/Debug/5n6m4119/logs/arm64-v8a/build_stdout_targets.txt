@@ -1,0 +1,280 @@
+ninja: Entering directory `/home/redstar/Projects/wlan-relay-console/app/.cxx/Debug/5n6m4119/arm64-v8a'
+[1/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/FrameParser.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/FrameParser.cpp:9:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/basic_types.h:30:9: warning: 'LE_P4BYTE_TO_HOST_4BYTE' macro redefined [-Wmacro-redefined]
+#define LE_P4BYTE_TO_HOST_4BYTE(__pStart) (le32_to_cpu(*((u32 *)(__pStart))))
+        ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/TxDescBits.h:35:9: note: previous definition is here
+#define LE_P4BYTE_TO_HOST_4BYTE(__pStart) (le32_to_cpu(*((u32*)(__pStart))))
+        ^
+1 warning generated.
+[2/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/FirmwareManager.cpp.o
+[3/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8814a_fw.c.o
+[4/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/PhydmWatchdog.cpp.o
+[5/363] Building C object devourer/CMakeFiles/devourer.dir/hal/Hal8814PwrSeq.c.o
+[6/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/BbDbgportReader.cpp.o
+[7/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/PowerTracking8812a.cpp.o
+[8/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8814a/Hal8814_PhyTables.c.o
+[9/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/EepromManager.cpp.o
+[10/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/WiFiDriver.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/WiFiDriver.cpp:18:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:288:8: warning: 'SetTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void SetTxMode(const devourer::TxMode& mode);
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:697:16: note: overridden virtual function is here
+  virtual void SetTxMode(const devourer::TxMode & /*mode*/) {}
+               ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/WiFiDriver.cpp:18:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:289:8: warning: 'ClearTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void ClearTxMode();
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:698:16: note: overridden virtual function is here
+  virtual void ClearTxMode() {}
+               ^
+2 warnings generated.
+[11/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/Iqk8814a.cpp.o
+[12/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/Halrf8822b.cpp.o
+[13/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/HalmacJaguar2Fw.cpp.o
+[14/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8822b_fw.c.o
+[15/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar1/RtlJaguarDevice.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.cpp:1:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:288:8: warning: 'SetTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void SetTxMode(const devourer::TxMode& mode);
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:697:16: note: overridden virtual function is here
+  virtual void SetTxMode(const devourer::TxMode & /*mode*/) {}
+               ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.cpp:1:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:289:8: warning: 'ClearTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void ClearTxMode();
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:698:16: note: overridden virtual function is here
+  virtual void ClearTxMode() {}
+               ^
+2 warnings generated.
+[16/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822b/Hal8822b_PhyTables.c.o
+[17/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/Phy8822bTables.cpp.o
+[18/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8821c_fw.c.o
+[19/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/HalmacJaguar2MacInit.cpp.o
+[20/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8821c/Hal8821c_PhyTables.c.o
+[21/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/HalJaguar2.cpp.o
+[22/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/Phy8821cTables.cpp.o
+[23/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/Halrf8821c.cpp.o
+[24/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/Halrf8822c.cpp.o
+[25/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/HalJaguar3.cpp.o
+[26/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/HalmacJaguar3Fw.cpp.o
+[27/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar2/RtlJaguar2Device.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar2/RtlJaguar2Device.cpp:28:
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar2/FrameParserJaguar2.h:8:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/basic_types.h:22:9: warning: 'le32_to_cpu' macro redefined [-Wmacro-redefined]
+#define le32_to_cpu(x) ((__u32)(x))
+        ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/ieee80211_radiotap.h:26:9: note: previous definition is here
+#define le32_to_cpu(x) (x)
+        ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar2/RtlJaguar2Device.cpp:28:
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar2/FrameParserJaguar2.h:8:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/basic_types.h:24:9: warning: 'le16_to_cpu' macro redefined [-Wmacro-redefined]
+#define le16_to_cpu(x) ((__u16)(x))
+        ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/ieee80211_radiotap.h:22:9: note: previous definition is here
+#define le16_to_cpu(x) (x)
+        ^
+2 warnings generated.
+[28/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/PhyTableLoaderJaguar3.cpp.o
+[29/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/HalmacJaguar3MacInit.cpp.o
+[30/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/Phy8822cTables.cpp.o
+[31/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8822c_fw.c.o
+[32/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822c/Hal8822c_IqkNctl.c.o
+[33/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8822e_fw.c.o
+[34/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822e/Hal8822e_PhyTables.c.o
+[35/363] Building C object devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822c/Hal8822c_PhyTables.c.o
+[36/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/Phy8822eTables.cpp.o
+[37/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/RadioManagementJaguar3.cpp.o
+[38/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/PhydmRuntimeJaguar3.cpp.o
+[39/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/Halrf8822e.cpp.o
+[40/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/rtl8733b/Rtl8733bBringup.cpp.o
+[41/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8733b_tables.c.o
+[42/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8733b_fw.c.o
+[43/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/jaguar3/RtlJaguar3Device.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar3/RtlJaguar3Device.cpp:28:
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar3/FrameParserJaguar3.h:10:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/basic_types.h:22:9: warning: 'le32_to_cpu' macro redefined [-Wmacro-redefined]
+#define le32_to_cpu(x) ((__u32)(x))
+        ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/ieee80211_radiotap.h:26:9: note: previous definition is here
+#define le32_to_cpu(x) (x)
+        ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar3/RtlJaguar3Device.cpp:28:
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar3/FrameParserJaguar3.h:10:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/basic_types.h:24:9: warning: 'le16_to_cpu' macro redefined [-Wmacro-redefined]
+#define le16_to_cpu(x) ((__u16)(x))
+        ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/ieee80211_radiotap.h:22:9: note: previous definition is here
+#define le16_to_cpu(x) (x)
+        ^
+2 warnings generated.
+[44/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/rtl8733b/Rtl8733bDevice.cpp.o
+[45/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/rtl8733b/Phy8733b.cpp.o
+[46/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8852b_fw.c.o
+[47/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/kestrel/KestrelFwSched.cpp.o
+[48/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/kestrel/KestrelFw.cpp.o
+[49/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_hw_cfg.c.o
+[50/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/kestrel/HalKestrel.cpp.o
+[51/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/rtl8733b/Halmac8733bMac.cpp.o
+[52/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_ch_info.c.o
+[53/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_edcca.c.o
+[54/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_cfo_trk.c.o
+[55/363] Building C object devourer/CMakeFiles/devourer.dir/hal/hal8852c_fw.c.o
+[56/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_dig.c.o
+[57/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_api.c.o
+[58/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_reg_cfg_8852b.c.o
+[59/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_hwimg_8852b.c.o
+[60/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_8852b.c.o
+[61/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_env_mntr.c.o
+[62/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_math_lib.c.o
+[63/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_physts.c.o
+[64/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_pmac_setting.c.o
+[65/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_interface.c.o
+[66/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_init.c.o
+[67/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852b/halbb_8852b_api.c.o
+[68/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_8852c.c.o
+[69/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_hwimg_8852c.c.o
+[70/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_reg_cfg_8852c.c.o
+[71/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_iqk.c.o
+[72/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/kestrel_halbb_helpers.c.o
+[73/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_init.c.o
+[74/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_interface.c.o
+[75/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/kestrel_halbb_glue.c.o
+[76/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_hw_cfg.c.o
+[77/363] Building C object devourer/CMakeFiles/kestrel_halbb.dir/hal/halbb/g6/vendor/halbb_8852c/halbb_8852c_api.c.o
+[78/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b.c.o
+[79/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_pmac.c.o
+[80/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_8852b_api.c.o
+[81/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_api.c.o
+[82/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_dack_8852b.c.o
+[83/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_efuse_8852b.c.o
+[84/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf.c.o
+[85/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_dpk_8852b.c.o
+[86/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_ops_rtl8852b.c.o
+[87/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_kfree_8852b.c.o
+[88/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_iqk_8852b.c.o
+[89/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_reg_cfg_8852b.c.o
+[90/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c.c.o
+[91/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_tssi_8852b.c.o
+[92/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_8852c_api.c.o
+[93/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_dack_8852c.c.o
+[94/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_txgapk_8852b.c.o
+[95/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_efuse_8852c.c.o
+[96/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_dpk_8852c.c.o
+[97/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_kfree_8852c.c.o
+[98/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_ops_rtl8852c.c.o
+[99/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_iqk_8852c.c.o
+[100/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852b/halrf_hwimg_8852b.c.o
+[101/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_reg_cfg_8852c.c.o
+[102/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/kestrel_halrf_glue.c.o
+[103/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/kestrel_halrf_helpers.c.o
+[104/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_txgapk_8852c.c.o
+[105/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_tssi_8852c.c.o
+[106/363] Building CXX object devourer/CMakeFiles/devourer.dir/src/kestrel/RtlKestrelDevice.cpp.o
+[107/363] Building C object devourer/CMakeFiles/kestrel_halrf.dir/hal/halrf/g6/vendor/halrf_8852c/halrf_hwimg_8852c.c.o
+[108/363] Linking CXX static library devourer/libdevourer.a
+[109/363] Linking CXX shared library /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/libwlanusb.so
+[110/363] Building CXX object devourer/CMakeFiles/dl_departure_tx.dir/tests/dl_departure_tx.cpp.o
+[111/363] Building CXX object devourer/CMakeFiles/dl_departure_tx.dir/examples/common/env_config.cpp.o
+[112/363] Building CXX object devourer/CMakeFiles/txegress_witness.dir/tests/txegress_witness.cpp.o
+[113/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/dl_departure_tx
+[114/363] Building CXX object devourer/CMakeFiles/ue_rx_probe.dir/tests/ue_rx_probe.cpp.o
+[115/363] Building CXX object devourer/CMakeFiles/duplex.dir/examples/duplex/main.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/duplex/main.cpp:76:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:288:8: warning: 'SetTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void SetTxMode(const devourer::TxMode& mode);
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:697:16: note: overridden virtual function is here
+  virtual void SetTxMode(const devourer::TxMode & /*mode*/) {}
+               ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/duplex/main.cpp:76:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:289:8: warning: 'ClearTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void ClearTxMode();
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:698:16: note: overridden virtual function is here
+  virtual void ClearTxMode() {}
+               ^
+2 warnings generated.
+[116/363] Building CXX object devourer/CMakeFiles/beacon_update_probe.dir/examples/common/env_config.cpp.o
+[117/363] Building CXX object devourer/CMakeFiles/kestrelprobe.dir/examples/kestrelprobe/main.cpp.o
+[118/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/kestrelprobe
+[119/363] Building CXX object devourer/CMakeFiles/cellcaps.dir/examples/common/env_config.cpp.o
+[120/363] Building CXX object devourer/CMakeFiles/txegress_witness.dir/examples/common/env_config.cpp.o
+[121/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/txegress_witness
+[122/363] Building CXX object devourer/CMakeFiles/beacon_update_probe.dir/tests/beacon_update_probe.cpp.o
+[123/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/beacon_update_probe
+[124/363] Building CXX object devourer/CMakeFiles/ue_rx_probe.dir/examples/common/env_config.cpp.o
+[125/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/ue_rx_probe
+[126/363] Building CXX object devourer/CMakeFiles/cellcaps.dir/examples/cellcaps/main.cpp.o
+[127/363] Building CXX object devourer/CMakeFiles/rtl8733bprobe.dir/examples/rtl8733bprobe/main.cpp.o
+[128/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/cellcaps
+[129/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/rtl8733bprobe
+[130/363] Building CXX object devourer/CMakeFiles/reglat.dir/tests/reglat.cpp.o
+[131/363] Linking CXX executable /home/redstar/Projects/wlan-relay-console/app/build/intermediates/cxx/Debug/5n6m4119/obj/arm64-v8a/reglat
+[132/363] Building CXX object devourer/CMakeFiles/rxdemo.dir/examples/common/env_config.cpp.o
+[133/363] Building CXX object devourer/CMakeFiles/txdemo.dir/examples/common/env_config.cpp.o
+[134/363] Building CXX object devourer/CMakeFiles/rxdemo.dir/examples/common/usb_select.cpp.o
+[135/363] Building CXX object devourer/CMakeFiles/EnvConfigSelftest.dir/tests/env_config_selftest.cpp.o
+[136/363] Building CXX object devourer/CMakeFiles/dwelltx.dir/examples/dwelltx/main.cpp.o
+FAILED: devourer/CMakeFiles/dwelltx.dir/examples/dwelltx/main.cpp.o 
+/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DDEVOURER_HAVE_8733B=1 -DDEVOURER_HAVE_8814=1 -DDEVOURER_HAVE_JAGUAR1=1 -DDEVOURER_HAVE_JAGUAR2=1 -DDEVOURER_HAVE_JAGUAR2_8821C=1 -DDEVOURER_HAVE_JAGUAR2_8822B=1 -DDEVOURER_HAVE_JAGUAR3=1 -DDEVOURER_HAVE_JAGUAR3_8822C=1 -DDEVOURER_HAVE_JAGUAR3_8822E=1 -DDEVOURER_HAVE_KESTREL=1 -DDEVOURER_HAVE_KESTREL_8852B=1 -DDEVOURER_HAVE_KESTREL_8852C=1 -DDEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/common -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti  -fno-limit-debug-info  -fPIE -std=gnu++20 -MD -MT devourer/CMakeFiles/dwelltx.dir/examples/dwelltx/main.cpp.o -MF devourer/CMakeFiles/dwelltx.dir/examples/dwelltx/main.cpp.o.d -o devourer/CMakeFiles/dwelltx.dir/examples/dwelltx/main.cpp.o -c /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/dwelltx/main.cpp
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/dwelltx/main.cpp:60:12: fatal error: 'libusb-1.0/libusb.h' file not found
+  #include <libusb-1.0/libusb.h>
+           ^~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+[137/363] Building CXX object devourer/CMakeFiles/txdemo.dir/examples/tx/main.cpp.o
+FAILED: devourer/CMakeFiles/txdemo.dir/examples/tx/main.cpp.o 
+/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DDEVOURER_HAVE_8733B=1 -DDEVOURER_HAVE_8814=1 -DDEVOURER_HAVE_JAGUAR1=1 -DDEVOURER_HAVE_JAGUAR2=1 -DDEVOURER_HAVE_JAGUAR2_8821C=1 -DDEVOURER_HAVE_JAGUAR2_8822B=1 -DDEVOURER_HAVE_JAGUAR3=1 -DDEVOURER_HAVE_JAGUAR3_8822C=1 -DDEVOURER_HAVE_JAGUAR3_8822E=1 -DDEVOURER_HAVE_KESTREL=1 -DDEVOURER_HAVE_KESTREL_8852B=1 -DDEVOURER_HAVE_KESTREL_8852C=1 -DDEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/common -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti  -fno-limit-debug-info  -fPIE -std=gnu++20 -MD -MT devourer/CMakeFiles/txdemo.dir/examples/tx/main.cpp.o -MF devourer/CMakeFiles/txdemo.dir/examples/tx/main.cpp.o.d -o devourer/CMakeFiles/txdemo.dir/examples/tx/main.cpp.o -c /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/tx/main.cpp
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/tx/main.cpp:55:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:288:8: warning: 'SetTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void SetTxMode(const devourer::TxMode& mode);
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:697:16: note: overridden virtual function is here
+  virtual void SetTxMode(const devourer::TxMode & /*mode*/) {}
+               ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/tx/main.cpp:55:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:289:8: warning: 'ClearTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void ClearTxMode();
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:698:16: note: overridden virtual function is here
+  virtual void ClearTxMode() {}
+               ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/tx/main.cpp:1028:18: error: use of undeclared identifier 'fork'
+    pid_t fpid = fork();
+                 ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/tx/main.cpp:2679:34: warning: left operand of comma operator has no effect [-Wunused-value]
+    } else if ((consec_fail == 0 &&
+                ~~~~~~~~~~~~~~~~ ^
+3 warnings and 1 error generated.
+[138/363] Building CXX object devourer/CMakeFiles/EnvConfigSelftest.dir/examples/common/env_config.cpp.o
+[139/363] Building CXX object devourer/CMakeFiles/precoder.dir/examples/precoder/main.cpp.o
+FAILED: devourer/CMakeFiles/precoder.dir/examples/precoder/main.cpp.o 
+/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/home/redstar/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DDEVOURER_HAVE_8733B=1 -DDEVOURER_HAVE_8814=1 -DDEVOURER_HAVE_JAGUAR1=1 -DDEVOURER_HAVE_JAGUAR2=1 -DDEVOURER_HAVE_JAGUAR2_8821C=1 -DDEVOURER_HAVE_JAGUAR2_8822B=1 -DDEVOURER_HAVE_JAGUAR3=1 -DDEVOURER_HAVE_JAGUAR3_8822C=1 -DDEVOURER_HAVE_JAGUAR3_8822E=1 -DDEVOURER_HAVE_KESTREL=1 -DDEVOURER_HAVE_KESTREL_8852B=1 -DDEVOURER_HAVE_KESTREL_8852C=1 -DDEVOURER_LOG_MAX_LEVEL=DEVOURER_LL_WARN -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/common -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8814a -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822e -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8822b -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/hal/phydm/rtl8821c -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/libusb/os -I/home/redstar/Projects/wlan-relay-console/native/wlanusb/libusb/android -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti  -fno-limit-debug-info  -fPIE -std=gnu++20 -MD -MT devourer/CMakeFiles/precoder.dir/examples/precoder/main.cpp.o -MF devourer/CMakeFiles/precoder.dir/examples/precoder/main.cpp.o.d -o devourer/CMakeFiles/precoder.dir/examples/precoder/main.cpp.o -c /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/precoder/main.cpp
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/precoder/main.cpp:244:3: error: use of undeclared identifier 'sleep'
+  sleep(2);
+  ^
+1 error generated.
+[140/363] Building CXX object devourer/CMakeFiles/dwelltx.dir/examples/common/env_config.cpp.o
+[141/363] Building CXX object devourer/CMakeFiles/rxdemo.dir/examples/rx/main.cpp.o
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/rx/main.cpp:40:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:288:8: warning: 'SetTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void SetTxMode(const devourer::TxMode& mode);
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:697:16: note: overridden virtual function is here
+  virtual void SetTxMode(const devourer::TxMode & /*mode*/) {}
+               ^
+In file included from /home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/examples/rx/main.cpp:40:
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/jaguar1/RtlJaguarDevice.h:289:8: warning: 'ClearTxMode' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  void ClearTxMode();
+       ^
+/home/redstar/Projects/wlan-relay-console/native/wlanusb/devourer/src/IRadio.h:698:16: note: overridden virtual function is here
+  virtual void ClearTxMode() {}
+               ^
+2 warnings generated.
+ninja: build stopped: subcommand failed.

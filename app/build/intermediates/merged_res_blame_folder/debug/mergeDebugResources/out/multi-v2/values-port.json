@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.wlanrelay.console.app-mergeDebugResources-34:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/redstar/.gradle/caches/8.14.8/transforms/266a03b79a9328421b12b4a507caf730/transformed/appcompat-1.7.0/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

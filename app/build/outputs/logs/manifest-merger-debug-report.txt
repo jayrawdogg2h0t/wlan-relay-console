@@ -1,0 +1,312 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:2:1-26:12
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:2:1-26:12
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:2:1-26:12
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.android.material:material:1.12.0] /home/redstar/.gradle/caches/8.14.8/transforms/a3c9c0cca8461e20ed01c39f44ac0e61/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/7691a66d17546ccb86d686ca85885332/transformed/constraintlayout-2.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/86ec9a9c74c4749170215c53f8ed0479/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/266a03b79a9328421b12b4a507caf730/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/451d874ffadefe67b7d761f9974c1054/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/redstar/.gradle/caches/8.14.8/transforms/b21ff5f92c43fbbce3437ecc93ded86a/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/b1663893711af20fa89072bdaf1b3467/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/6503cdadd4142a8996b43f41cd2cea34/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/893e8ef1148d0f3d58ee5aeea19ef36d/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/332831c9cfc4e17edacfbdf7ab93e863/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/374145b1fc2089c6e924d3e82cb319ac/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/redstar/.gradle/caches/8.14.8/transforms/13fc3636ef3a75059b74f3b6014e65a3/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/d8c70c8228b2bff70811bfe743f358d7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/78fc96dc2141c3c16bbabff6d54ebb8f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/cbcdd536eb72843a547803d315039dd9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/58fbd8fdc357ebaa85f8ba1a1d9d6123/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/9312b049c58305fe0f6bc11e6ae7373d/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/fbbd5a507388767e234c5c3eb5f374d0/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/090642c8c98675d91d7ca772da59ee09/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/8e810d232879aa5a2bcfc490eb70a0d2/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/a3bb804e613f2760cc80f36f863fb08b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/f441a977f8458e49f149aa2b6fab69ad/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/62fc27413889c14f17299b48e98f1911/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/6879fd760fc45ba8b89dc22042831bdd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/74868b6401bfc9c702f96175a1daa8f8/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/9f568ef3c276789ad1b1d97065625960/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/dd07afbba2df568252dd3c3a32d81611/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/94a4dd6acff26bebba3546c38c89a77f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/36e78574c2fb164c20a257b3dad0d6c8/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/0ab9f192b2f819a093a011d8b169cb51/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/cbb25cbb92a53ca25b332156b9246a23/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/8ecee7ae0f7eeb9c048b5fa2108916c3/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/3e96593a992d460a76574754208aee7e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/022bbed0de7f4173c093646f469fc9c7/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/48a0b6dfc472e41a3ffd4a298dd3e51b/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/137c35e5728d50865f49d12940e31409/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/59ecd913d5266eedaa9e926dbd8dc910/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/3d56ac8f8b13a0c723f39ff82abd6872/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/46437e150e5270c5c3522a955c8f1cbf/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/949d0028f4946e17a9ad6393a92c1d15/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/29bccbcee514dd2b91bcade514742946/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/4bd806ff509282a2aadaec7411f0f307/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:5:5-7:38
+	android:maxSdkVersion
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:7:9-35
+	android:name
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:6:9-65
+application
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:9:5-24:19
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:9:5-24:19
+MERGED from [com.google.android.material:material:1.12.0] /home/redstar/.gradle/caches/8.14.8/transforms/a3c9c0cca8461e20ed01c39f44ac0e61/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/redstar/.gradle/caches/8.14.8/transforms/a3c9c0cca8461e20ed01c39f44ac0e61/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/7691a66d17546ccb86d686ca85885332/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/7691a66d17546ccb86d686ca85885332/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/59ecd913d5266eedaa9e926dbd8dc910/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/59ecd913d5266eedaa9e926dbd8dc910/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:13:9-35
+	android:label
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:12:9-41
+	android:icon
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:11:9-56
+	android:allowBackup
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:10:9-36
+	android:theme
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:14:9-54
+activity#com.wlanrelay.console.MainActivity
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:16:9-23:20
+	android:exported
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:18:13-36
+	android:name
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml:21:27-74
+uses-sdk
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /home/redstar/.gradle/caches/8.14.8/transforms/a3c9c0cca8461e20ed01c39f44ac0e61/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/redstar/.gradle/caches/8.14.8/transforms/a3c9c0cca8461e20ed01c39f44ac0e61/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/7691a66d17546ccb86d686ca85885332/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/7691a66d17546ccb86d686ca85885332/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/86ec9a9c74c4749170215c53f8ed0479/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/86ec9a9c74c4749170215c53f8ed0479/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/266a03b79a9328421b12b4a507caf730/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/redstar/.gradle/caches/8.14.8/transforms/266a03b79a9328421b12b4a507caf730/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/451d874ffadefe67b7d761f9974c1054/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/451d874ffadefe67b7d761f9974c1054/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/redstar/.gradle/caches/8.14.8/transforms/b21ff5f92c43fbbce3437ecc93ded86a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/redstar/.gradle/caches/8.14.8/transforms/b21ff5f92c43fbbce3437ecc93ded86a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/b1663893711af20fa89072bdaf1b3467/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/b1663893711af20fa89072bdaf1b3467/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/6503cdadd4142a8996b43f41cd2cea34/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/redstar/.gradle/caches/8.14.8/transforms/6503cdadd4142a8996b43f41cd2cea34/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/893e8ef1148d0f3d58ee5aeea19ef36d/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/893e8ef1148d0f3d58ee5aeea19ef36d/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/332831c9cfc4e17edacfbdf7ab93e863/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/332831c9cfc4e17edacfbdf7ab93e863/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/374145b1fc2089c6e924d3e82cb319ac/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/374145b1fc2089c6e924d3e82cb319ac/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/redstar/.gradle/caches/8.14.8/transforms/13fc3636ef3a75059b74f3b6014e65a3/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/redstar/.gradle/caches/8.14.8/transforms/13fc3636ef3a75059b74f3b6014e65a3/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/d8c70c8228b2bff70811bfe743f358d7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/d8c70c8228b2bff70811bfe743f358d7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/78fc96dc2141c3c16bbabff6d54ebb8f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/78fc96dc2141c3c16bbabff6d54ebb8f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/cbcdd536eb72843a547803d315039dd9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/cbcdd536eb72843a547803d315039dd9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/58fbd8fdc357ebaa85f8ba1a1d9d6123/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/58fbd8fdc357ebaa85f8ba1a1d9d6123/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/9312b049c58305fe0f6bc11e6ae7373d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/9312b049c58305fe0f6bc11e6ae7373d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/fbbd5a507388767e234c5c3eb5f374d0/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/fbbd5a507388767e234c5c3eb5f374d0/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/090642c8c98675d91d7ca772da59ee09/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/090642c8c98675d91d7ca772da59ee09/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/8e810d232879aa5a2bcfc490eb70a0d2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/redstar/.gradle/caches/8.14.8/transforms/8e810d232879aa5a2bcfc490eb70a0d2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/a3bb804e613f2760cc80f36f863fb08b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/a3bb804e613f2760cc80f36f863fb08b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/f441a977f8458e49f149aa2b6fab69ad/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/redstar/.gradle/caches/8.14.8/transforms/f441a977f8458e49f149aa2b6fab69ad/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/62fc27413889c14f17299b48e98f1911/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/62fc27413889c14f17299b48e98f1911/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/6879fd760fc45ba8b89dc22042831bdd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/6879fd760fc45ba8b89dc22042831bdd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/74868b6401bfc9c702f96175a1daa8f8/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/74868b6401bfc9c702f96175a1daa8f8/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/9f568ef3c276789ad1b1d97065625960/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/9f568ef3c276789ad1b1d97065625960/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/dd07afbba2df568252dd3c3a32d81611/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/dd07afbba2df568252dd3c3a32d81611/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/94a4dd6acff26bebba3546c38c89a77f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/94a4dd6acff26bebba3546c38c89a77f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/36e78574c2fb164c20a257b3dad0d6c8/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/36e78574c2fb164c20a257b3dad0d6c8/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/0ab9f192b2f819a093a011d8b169cb51/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/0ab9f192b2f819a093a011d8b169cb51/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/cbb25cbb92a53ca25b332156b9246a23/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/cbb25cbb92a53ca25b332156b9246a23/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/8ecee7ae0f7eeb9c048b5fa2108916c3/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/8ecee7ae0f7eeb9c048b5fa2108916c3/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/3e96593a992d460a76574754208aee7e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/3e96593a992d460a76574754208aee7e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/022bbed0de7f4173c093646f469fc9c7/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/022bbed0de7f4173c093646f469fc9c7/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/48a0b6dfc472e41a3ffd4a298dd3e51b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/48a0b6dfc472e41a3ffd4a298dd3e51b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/137c35e5728d50865f49d12940e31409/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/137c35e5728d50865f49d12940e31409/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/59ecd913d5266eedaa9e926dbd8dc910/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/59ecd913d5266eedaa9e926dbd8dc910/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/3d56ac8f8b13a0c723f39ff82abd6872/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/3d56ac8f8b13a0c723f39ff82abd6872/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/46437e150e5270c5c3522a955c8f1cbf/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/46437e150e5270c5c3522a955c8f1cbf/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/949d0028f4946e17a9ad6393a92c1d15/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/949d0028f4946e17a9ad6393a92c1d15/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/29bccbcee514dd2b91bcade514742946/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/redstar/.gradle/caches/8.14.8/transforms/29bccbcee514dd2b91bcade514742946/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/4bd806ff509282a2aadaec7411f0f307/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/redstar/.gradle/caches/8.14.8/transforms/4bd806ff509282a2aadaec7411f0f307/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/redstar/Projects/wlan-relay-console/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/redstar/.gradle/caches/8.14.8/transforms/207a5245fe930e8db4d5b493b55e25f2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/redstar/.gradle/caches/8.14.8/transforms/ba46913f17a318ca12dc76130455ec0b/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.wlanrelay.console.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.wlanrelay.console.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/redstar/.gradle/caches/8.14.8/transforms/0a0fe204c525fb659effe3b199788a01/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/redstar/.gradle/caches/8.14.8/transforms/25d92f1d1329104b053d00616da54f8b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/redstar/.gradle/caches/8.14.8/transforms/a7b42bde2ef0fdb59e32d6a0bfb78849/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
